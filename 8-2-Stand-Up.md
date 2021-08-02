@@ -1,0 +1,1 @@
+Some are struggling with different aspect of implementing their ERD on Salesforce 
