@@ -1,0 +1,1 @@
+Further discussion of ERD, some are close to finalizing the ERD, some are continue working on Badges
