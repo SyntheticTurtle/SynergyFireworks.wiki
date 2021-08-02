@@ -1,1 +1,1 @@
-Some are struggling with different aspect of implementing their ERD on Salesforce. The weekend was a reality check if each individual's workload. Some had to limit what needed to be done, some restarted their project, all were overwhelmed in different aspect.  
+Some are struggling with different aspect of implementing their ERD on Salesforce. The weekend was a reality check if each individual's workload. Some had to limit what needed to be done, some restarted their project, all were overwhelmed in different aspect or confused where to look for help.  
