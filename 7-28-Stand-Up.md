@@ -1,0 +1,1 @@
+Some did some badges, and continued to work on ERD individually
