@@ -1,1 +1,1 @@
-Mental break to reflect on project 0 and many did badges
+Mental break to reflect on project 0 and many did badges. Going forward, everyone has a solid plan and motivation for project 0
