@@ -1,0 +1,1 @@
+Some did badges and everyone made progress on project 0 by increasing security, adding new custom objects, and/or redo-ing certain aspect of their project. Also, everyone has signed the contract
